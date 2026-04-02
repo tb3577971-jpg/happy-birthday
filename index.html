@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Maryam!</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background: #f9e6ff;
+      color: #5a2a83;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      margin: 0;
+    }
+    #birthday-message {
+      display: none;
+      font-size: 2rem;
+      padding: 20px;
+      background: #ffd6f0;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    input[type="password"] {
+      padding: 10px;
+      font-size: 1rem;
+      border-radius: 5px;
+      border: 2px solid #5a2a83;
+      margin-right: 10px;
+    }
+    button {
+      padding: 10px 15px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 5px;
+      background-color: #5a2a83;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #432061;
+    }
+  </style>
+</head>
+<body>
+
+  <div>
+    <h1>Enter the password to see your birthday surprise!</h1>
+    <input type="password" id="pass" placeholder="MM/DD">
+    <button onclick="checkPassword()">Submit</button>
+    
+    <div id="birthday-message">
+      🎉 Happy 17th Birthday, Maryam! 🎉<br>
+      Gurl… hope your day is as amazing as you are! 💖
+    </div>
+  </div>
+
+  <script>
+    function checkPassword() {
+      const password = document.getElementById('pass').value;
+      if (password === "06/05") {
+        document.getElementById('birthday-message').style.display = "block";
+      } else {
+        alert("Oops! Wrong password 😅");
+      }
+    }
+  </script>
+
+</body>
+</html>
